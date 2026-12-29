@@ -1,0 +1,35 @@
+# Physical Education
+
+An interactive, textbook-level atlas of the body and how to train it.
+
+- **Muscles** (`muscles.html`): 44 muscles and groups in a superficial and a deep layer, anterior and posterior. Each has attachments, action, innervation, exercises, weekly dose and technique points.
+- **Bones** (`bones.html`): the skeleton in 24 groups, anterior and posterior. Each has type, joints, landmarks, function and how to load it.
+
+Every page is available in English and Simplified Chinese (button in the header; `?lang=zh` or `?lang=en` forces one).
+
+## Run
+
+No build step and no dependencies. Open `index.html` in a browser, or serve the folder:
+
+```sh
+python3 -m http.server 8000
+```
+
+## Structure
+
+| File | Purpose |
+| --- | --- |
+| `js/body.js` | Shared body outline (female proportions, 400 × 884 units, one half mirrored) |
+| `js/figure-muscles.js`, `js/figure-muscles-deep.js`, `js/figure-bones.js` | Vector shapes for each view, keyed by structure id. The deep muscle layer is drawn over the skeleton |
+| `js/data-muscles.js`, `js/data-bones.js` | English reference text for each structure |
+| `js/data-muscles.zh.js`, `js/data-bones.zh.js` | Chinese text, keyed by the same ids |
+| `js/data-muscles-deep.js` | Deep-layer muscles, English and Chinese together |
+| `js/i18n.js` | Chooses the language; static page text is in the HTML twice, marked `lang="en"` / `lang="zh"` |
+| `js/atlas.js` | Draws the figures and handles hover, selection, index, search and deep links (`muscles.html#deltoid`) |
+| `css/style.css` | All styling |
+
+To add a structure, add an entry to the data file (and its Chinese text under the same `id`) and one or more shapes with that `id` to the figure file.
+
+## Content
+
+Anatomy follows *Gray's Anatomy* (42nd ed.). Training and bone-loading guidance cites the studies listed at the bottom of each page. The figures are schematic drawings, not traced from scans. This is educational material, not medical advice.

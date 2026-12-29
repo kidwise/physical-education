@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-title-zh="体育 — 认识身体与科学训练的交互式图谱">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physical Education — an interactive atlas of the body and how to train it</title>
+<meta name="description" content="Interactive, textbook-level atlases of the muscles and bones, with evidence-based guidance on training each one. 交互式肌肉与骨骼图谱。">
+<script src="js/i18n.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html"><span lang="en">Physical Education</span><span lang="zh">体育</span></a>
+  <nav>
+    <a href="muscles.html"><span lang="en">Muscles</span><span lang="zh">肌肉</span></a>
+    <a href="bones.html"><span lang="en">Bones</span><span lang="zh">骨骼</span></a>
+    <button class="lang-btn" id="lang" type="button">中文</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow"><span lang="en">An interactive atlas</span><span lang="zh">交互式图谱</span></p>
+    <h1><span lang="en">Know the body you train.</span><span lang="zh">认识你所训练的身体。</span></h1>
+    <p lang="en">Training works better when you understand what you are training. These plates show the muscles and bones of the body. Select any structure to learn what it is, what it does, and how to make it stronger, based on anatomy texts and exercise science.</p>
+    <p lang="zh">了解自己在练什么，训练才会更有效。这些图谱展示了人体的肌肉和骨骼。点选任意结构，即可了解它是什么、有什么功能，以及如何让它变得更强。内容依据解剖学教材和运动科学研究。</p>
+  </section>
+
+  <section class="doors">
+    <a class="door m" href="muscles.html">
+      <div id="pm"></div>
+      <div>
+        <p class="eyebrow"><span lang="en">Atlas I</span><span lang="zh">图谱一</span></p>
+        <h2><span lang="en">Muscles</span><span lang="zh">肌肉</span></h2>
+        <p lang="en">44 muscles and muscle groups in superficial and deep layers, front and back. Attachments, actions and nerve supply, with exercises, weekly dose and technique for each.</p>
+        <p lang="zh">44块肌肉和肌群，分浅层和深层，前面和后面。包括起止点、作用和神经支配，以及每块肌肉的训练动作、每周训练量和技术要点。</p>
+        <span class="go"><span lang="en">Open the muscle atlas →</span><span lang="zh">打开肌肉图谱 →</span></span>
+      </div>
+    </a>
+    <a class="door b" href="bones.html">
+      <div id="pb"></div>
+      <div>
+        <p class="eyebrow"><span lang="en">Atlas II</span><span lang="zh">图谱二</span></p>
+        <h2><span lang="en">Bones</span><span lang="zh">骨骼</span></h2>
+        <p lang="en">The 206 bones in 24 groups, front and back. Structure, joints and function, with the kinds of loading that keep each bone strong.</p>
+        <p lang="zh">206块骨分为24组，前面和后面。包括结构、关节和功能，以及让每块骨保持强健的负荷方式。</p>
+        <span class="go"><span lang="en">Open the bone atlas →</span><span lang="zh">打开骨骼图谱 →</span></span>
+      </div>
+    </a>
+  </section>
+</main>
+
+<footer><span lang="en">Educational material, not medical advice.</span><span lang="zh">本站内容仅供学习参考，不构成医疗建议。</span></footer>
+
+<script src="js/body.js"></script>
+<script src="js/figure-muscles.js"></script>
+<script src="js/figure-bones.js"></script>
+<script src="js/atlas.js"></script>
+<script>
+Atlas.preview('pm', 'muscle', MUSCLE_FIGURE.front);
+Atlas.preview('pb', 'bone', BONE_FIGURE.front);
+</script>
+</body>
+</html>
