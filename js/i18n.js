@@ -1,10 +1,10 @@
-/* Language: ?lang=zh|en, else the saved choice, else the browser language.
+/* Language: ?lang=zh|en, else the choice saved by the language button, else English.
    Loaded in <head> so the right language shows on first paint.
    Static text lives in the HTML twice, marked lang="en" / lang="zh"; CSS hides the other one. */
 (function () {
   var q = new URLSearchParams(location.search).get('lang'), saved = null;
   try { saved = localStorage.getItem('pe-lang'); } catch (e) {}
-  var lang = q || saved || ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+  var lang = q || saved || 'en';
   if (lang !== 'zh') lang = 'en';
   var root = document.documentElement;
   root.dataset.lang = lang;
