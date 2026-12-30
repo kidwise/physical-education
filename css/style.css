@@ -18,6 +18,7 @@ body.cardio { --accent: #7a3560; --accent-soft: #f0dfe9; }
 body.joints { --accent: #b0561a; --accent-soft: #f6e2d2; }
 body.women { --accent: #b23a6b; --accent-soft: #f7dfe8; }
 body.nutrition { --accent: #6a4c93; --accent-soft: #e6def0; }
+body.injury { --accent: #46627a; --accent-soft: #dfe7ee; }
 body.young { --accent: #2b6ea6; --accent-soft: #dbe8f3; }
 body.older { --accent: #4f6a1c; --accent-soft: #e6ecd0; }
 
@@ -481,10 +482,9 @@ footer { margin-top: 72px; padding: 26px 32px 40px; border-top: 1px solid var(--
 
 /* ---------- nutrition */
 .door.n { --accent: #6a4c93; }
-.door.v.n .go, .door.v.n p.eyebrow { color: #6a4c93; }
+.door.n .go, .door.n p.eyebrow { color: #6a4c93; }
 .curves .ea { stroke: none; }
 .curves .ea.r { fill: #efcfc9; } .curves .ea.a { fill: #f3e3c2; } .curves .ea.g { fill: #dfeadf; }
-.curves.mini.eabar svg { max-height: 70px; width: 100%; }
 .curves.mini.eabar .tick { stroke-width: 3; }
 .amounts .zone strong { font-size: 27px; }
 .amounts .zone strong .word { font-size: 21px; }
@@ -493,3 +493,8 @@ footer { margin-top: 72px; padding: 26px 32px 40px; border-top: 1px solid var(--
 .amounts .zin .toggle button:first-child { border-left: 1px solid var(--rule); border-radius: 6px 0 0 6px; }
 .amounts .zin .toggle button:last-child { border-radius: 0 6px 6px 0; }
 @media (max-width: 859px) { .amounts .zout { flex-direction: column; } .dose-table { font-size: 14px; } }
+
+/* ---------- injury */
+.door.i { --accent: #46627a; }
+.door.i .go, .door.i p.eyebrow { color: #46627a; }
+.curves .gap { fill: var(--accent-soft); }
