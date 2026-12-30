@@ -16,6 +16,7 @@ body.principles { --accent: #2f6b4f; --accent-soft: #dcebe2; }
 body.programs { --accent: #8a5a12; --accent-soft: #f3e6cd; }
 body.cardio { --accent: #7a3560; --accent-soft: #f0dfe9; }
 body.joints { --accent: #b0561a; --accent-soft: #f6e2d2; }
+body.women { --accent: #b23a6b; --accent-soft: #f7dfe8; }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -416,3 +417,24 @@ footer { margin-top: 72px; padding: 26px 32px 40px; border-top: 1px solid var(--
 .door.j .go, .door.j p.eyebrow { color: #b0561a; }
 .door.c { grid-template-columns: 210px 1fr; }
 .wedges svg { display: block; width: 100%; height: auto; }
+
+/* ---------- women */
+.door.w { --accent: #b23a6b; }
+.door.v.w .go, .door.v.w p.eyebrow { color: #b23a6b; }
+.curves.one { grid-template-columns: 1fr; border-top: 0; padding-top: 0; }
+.curves .band { fill: var(--accent-soft); stroke: none; }
+.door .curves .band { fill: #f7dfe8; }
+.curves.mini.life .curve { stroke-width: 5; }
+.curves .ticks text { font-size: 11.5px; }
+.stages { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 20px 24px 22px; }
+.stage-tabs { display: inline-flex; flex-wrap: wrap; margin-bottom: 18px; }
+.stage-out { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 28px; }
+.stage-out h3 { font: 600 11px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.stage-out .do h3 { color: var(--accent); border-bottom-color: var(--accent); }
+.stage-out .warn h3 { color: hsl(4 70% 42%); border-bottom-color: hsl(4 70% 42%); }
+.stage-out ul { margin: 0; padding: 0; list-style: none; }
+.stage-out li { font-size: 15px; line-height: 1.5; padding: 0 0 10px 16px; position: relative; }
+.stage-out li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--rule); }
+.stage-out .do li::before { background: var(--accent); }
+.stage-out .warn li::before { background: hsl(4 70% 46%); }
+@media (max-width: 959px) { .stage-out { grid-template-columns: 1fr; gap: 18px; } }
