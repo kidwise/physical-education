@@ -14,6 +14,7 @@ body.bones { --accent: #1f6a6e; --accent-soft: #d9e9e8; }
 body.movements { --accent: #3a4c8c; --accent-soft: #e0e4f1; }
 body.principles { --accent: #2f6b4f; --accent-soft: #dcebe2; }
 body.programs { --accent: #8a5a12; --accent-soft: #f3e6cd; }
+body.cardio { --accent: #7a3560; --accent-soft: #f0dfe9; }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -357,3 +358,34 @@ footer { margin-top: 72px; padding: 26px 32px 40px; border-top: 1px solid var(--
   .day b { font-size: 11px !important; }
   .day:not(.on) b { display: none; }
 }
+
+/* ---------- heart and lungs */
+.door.c { --accent: #7a3560; }
+.door.c .go, .door.c p.eyebrow { color: #7a3560; }
+.curves.mini.pulse .curve { stroke-width: 3.5; stroke-linejoin: round; }
+.oxy { margin: 8px 0 0; border-top: 1px solid var(--rule); padding-top: 26px; }
+.oxy svg { display: block; width: 100%; height: auto; max-width: 1100px; margin: 0 auto; }
+.oxy .nd { fill: var(--card); stroke: var(--accent); stroke-width: 2.5; }
+.oxy text { font: 14px var(--sans); fill: var(--muted); }
+.oxy text.k { font: 600 19px var(--serif); fill: var(--ink); }
+.oxy text.num { font: 600 11px var(--sans); letter-spacing: .1em; fill: var(--accent); }
+.oxy text.s { font-size: 11.5px; letter-spacing: .04em; }
+.oxy .art { stroke: hsl(4 70% 48%); stroke-width: 3; fill: none; }
+.oxy .ven { stroke: hsl(215 45% 50%); stroke-width: 3; fill: none; }
+.oxy .art-t { fill: hsl(4 70% 42%); } .oxy .ven-t { fill: hsl(215 45% 42%); }
+.card .freq { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; color: var(--accent); margin-top: 10px; }
+.zones { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 20px 22px 16px; margin-top: 18px; }
+.zin { display: flex; flex-wrap: wrap; gap: 14px 28px; margin-bottom: 16px; }
+.zin label span { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+.zin input { font: 600 20px var(--sans); width: 110px; padding: 7px 10px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; color: var(--ink); }
+.zin input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.zout { display: flex; gap: 6px; }
+.zone { border-radius: 8px; padding: 14px 16px; color: var(--ink); min-width: 0; }
+.zone b { display: block; font: 600 12px var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+.zone strong { display: block; font: 600 30px var(--serif); line-height: 1.2; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+.zone strong small { font: 400 13px var(--sans); }
+.zone span { display: block; font-size: 14px; }
+.zone em { display: block; font-style: normal; font-size: 12px; color: var(--muted); margin-top: 6px; }
+.zone.z1 { background: #dfeadf; } .zone.z2 { background: #f3e3c2; } .zone.z3 { background: #efcfc9; }
+.znote { margin: 12px 0 0; font-size: 13.5px; color: var(--muted); }
+@media (max-width: 859px) { .zout { flex-direction: column; } .oxy svg { min-width: 640px; } .oxy { overflow-x: auto; } }

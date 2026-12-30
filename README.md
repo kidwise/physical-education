@@ -7,6 +7,7 @@ An interactive, textbook-level atlas of the body and how to train it.
 - **Movements** (`movements.html`): the nine basic movement patterns (squat, hinge, lunge, horizontal and vertical push and pull, loaded carry, trunk). Selecting one colours the muscles that perform it by role on the muscle figures, with a pose diagram, technique, common faults, progressions and variations.
 - **Principles** (`principles.html`): how the body adapts to training. The stress, recovery and adaptation cycle, eight rules that follow from it, what adapts and how fast, when to add load, and the dose for health.
 - **Programmes** (`programs.html`): training plans for two, three or four days a week, with body weight, dumbbells or a gym, in a full or 20-minute version. Built from `js/data-programs.js` by `js/programs.js`; the choice is kept in the URL (`programs.html#3-db-full`).
+- **Heart and lungs** (`cardio.html`): aerobic training. The oxygen path and what training changes, three intensities with a heart-rate zone calculator (`js/cardio.js`), four methods, and how to combine them with the strength plans.
 
 Every page is available in English and Simplified Chinese (button in the header; `?lang=zh` or `?lang=en` forces one).
 
