@@ -4,6 +4,7 @@ An interactive, textbook-level atlas of the body and how to train it.
 
 - **Muscles** (`muscles.html`): 44 muscles and groups in a superficial and a deep layer, anterior and posterior. Each has attachments, action, innervation, exercises, weekly dose and technique points.
 - **Bones** (`bones.html`): the skeleton in 24 groups, anterior and posterior. Each has type, joints, landmarks, function and how to load it.
+- **Movements** (`movements.html`): the nine basic movement patterns (squat, hinge, lunge, horizontal and vertical push and pull, loaded carry, trunk). Selecting one colours the muscles that perform it by role on the muscle figures, with a pose diagram, technique, common faults, progressions and variations.
 
 Every page is available in English and Simplified Chinese (button in the header; `?lang=zh` or `?lang=en` forces one).
 
@@ -24,6 +25,9 @@ python3 -m http.server 8000
 | `js/data-muscles.js`, `js/data-bones.js` | English reference text for each structure |
 | `js/data-muscles.zh.js`, `js/data-bones.zh.js` | Chinese text, keyed by the same ids |
 | `js/data-muscles-deep.js` | Deep-layer muscles, English and Chinese together |
+| `js/data-movements.js`, `js/data-movements.zh.js` | Movement patterns: muscles by role (ids from the muscle data), steps, faults, progressions; English and Chinese |
+| `js/figure-poses.js` | Side-view pose diagrams, drawn from a few joint positions per pose |
+| `js/movements.js` | The movement page: colours the muscle figures by role, links to the muscle atlas (`movements.html#hinge`) |
 | `js/i18n.js` | Chooses the language; static page text is in the HTML twice, marked `lang="en"` / `lang="zh"` |
 | `js/atlas.js` | Draws the figures and handles hover, selection, index, search and deep links (`muscles.html#deltoid`) |
 | `css/style.css` | All styling |

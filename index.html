@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Physical Education — an interactive atlas of the body and how to train it</title>
-<meta name="description" content="Interactive, textbook-level atlases of the muscles and bones, with evidence-based guidance on training each one. 交互式肌肉与骨骼图谱。">
+<meta name="description" content="Interactive, textbook-level atlases of the muscles, bones and basic movements, with evidence-based guidance on training each one. 交互式肌肉、骨骼与动作图谱。">
 <script src="js/i18n.js"></script>
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -14,6 +14,7 @@
   <nav>
     <a href="muscles.html"><span lang="en">Muscles</span><span lang="zh">肌肉</span></a>
     <a href="bones.html"><span lang="en">Bones</span><span lang="zh">骨骼</span></a>
+    <a href="movements.html"><span lang="en">Movements</span><span lang="zh">动作</span></a>
     <button class="lang-btn" id="lang" type="button">中文</button>
   </nav>
 </header>
@@ -22,8 +23,8 @@
   <section class="hero">
     <p class="eyebrow"><span lang="en">An interactive atlas</span><span lang="zh">交互式图谱</span></p>
     <h1><span lang="en">Know the body you train.</span><span lang="zh">认识你所训练的身体。</span></h1>
-    <p lang="en">Training works better when you understand what you are training. These plates show the muscles and bones of the body. Select any structure to learn what it is, what it does, and how to make it stronger, based on anatomy texts and exercise science.</p>
-    <p lang="zh">了解自己在练什么，训练才会更有效。这些图谱展示了人体的肌肉和骨骼。点选任意结构，即可了解它是什么、有什么功能，以及如何让它变得更强。内容依据解剖学教材和运动科学研究。</p>
+    <p lang="en">Training works better when you understand what you are training. These plates show the muscles and bones of the body and the basic movements that train them. Select any structure or movement to learn what it is, what it does, and how to train it, based on anatomy texts and exercise science.</p>
+    <p lang="zh">了解自己在练什么，训练才会更有效。这些图谱展示了人体的肌肉、骨骼，以及训练它们的基本动作。点选任意结构或动作，即可了解它是什么、有什么功能，以及如何训练。内容依据解剖学教材和运动科学研究。</p>
   </section>
 
   <section class="doors">
@@ -47,6 +48,16 @@
         <span class="go"><span lang="en">Open the bone atlas →</span><span lang="zh">打开骨骼图谱 →</span></span>
       </div>
     </a>
+    <a class="door v" href="movements.html">
+      <div id="pv" class="strip"></div>
+      <div>
+        <p class="eyebrow"><span lang="en">Atlas III</span><span lang="zh">图谱三</span></p>
+        <h2><span lang="en">Movements</span><span lang="zh">动作</span></h2>
+        <p lang="en">The nine basic movements of strength training: squat, hinge, lunge, push, pull, carry and brace. Which muscles do the work, how to perform each one, common faults and how to progress.</p>
+        <p lang="zh">力量训练的九种基本动作：深蹲、髋铰链、弓步、推、拉、负重行走和躯干抗动。包括参与的肌肉、动作要领、常见错误和进阶方法。</p>
+        <span class="go"><span lang="en">Open the movement atlas →</span><span lang="zh">打开动作图谱 →</span></span>
+      </div>
+    </a>
   </section>
 </main>
 
@@ -55,10 +66,12 @@
 <script src="js/body.js"></script>
 <script src="js/figure-muscles.js"></script>
 <script src="js/figure-bones.js"></script>
+<script src="js/figure-poses.js"></script>
 <script src="js/atlas.js"></script>
 <script>
 Atlas.preview('pm', 'muscle', MUSCLE_FIGURE.front);
 Atlas.preview('pb', 'bone', BONE_FIGURE.front);
+document.getElementById('pv').innerHTML = Poses.strip([['squat', 1], ['hinge', 1], ['lunge', 1], ['push-horizontal', 0], ['push-vertical', 1], ['pull-horizontal', 1], ['pull-vertical', 1], ['carry', 1], ['trunk', 0]]);
 </script>
 </body>
 </html>

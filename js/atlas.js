@@ -326,5 +326,5 @@
     `<h3>${STR.load}</h3><p>${b.load}</p>` +
     (b.note ? `<aside class="note"><b>${STR.note}</b>${b.note}</aside>` : '');
 
-  window.Atlas = { init, preview, renderMuscle, renderBone };
+  window.Atlas = { init, preview, renderMuscle, renderBone, figure: buildFigure };
 })();
