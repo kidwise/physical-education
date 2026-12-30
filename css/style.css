@@ -17,6 +17,7 @@ body.programs { --accent: #8a5a12; --accent-soft: #f3e6cd; }
 body.cardio { --accent: #7a3560; --accent-soft: #f0dfe9; }
 body.joints { --accent: #b0561a; --accent-soft: #f6e2d2; }
 body.women { --accent: #b23a6b; --accent-soft: #f7dfe8; }
+body.young { --accent: #2b6ea6; --accent-soft: #dbe8f3; }
 body.older { --accent: #4f6a1c; --accent-soft: #e6ecd0; }
 
 * { box-sizing: border-box; }
@@ -466,3 +467,13 @@ footer { margin-top: 72px; padding: 26px 32px 40px; border-top: 1px solid var(--
 .curves.mini.life .curve { stroke-width: 9; }
 .curves.mini.life .need { stroke-width: 4; }
 .dose-table td b { white-space: nowrap; }
+
+/* ---------- young people; three-door row */
+.door.y { --accent: #2b6ea6; }
+.door.y .go, .door.y p.eyebrow { color: #2b6ea6; }
+.doors.three { grid-template-columns: repeat(3, 1fr); }
+.doors .doors.three { grid-column: 1 / -1; margin-top: 0; }
+.doors.three .door { grid-template-columns: 1fr; align-content: start; padding: 22px 24px; gap: 14px; }
+.doors.three .door h2 { font-size: 26px; }
+.doors.three .curves.mini svg { max-height: 96px; margin: 0 auto; }
+@media (max-width: 1039px) { .doors.three { grid-template-columns: 1fr; } }
