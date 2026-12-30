@@ -9,7 +9,9 @@ An interactive, textbook-level atlas of the body and how to train it.
 - **Principles** (`principles.html`): how the body adapts to training. The stress, recovery and adaptation cycle, eight rules that follow from it, what adapts and how fast, when to add load, and the dose for health.
 - **Programmes** (`programs.html`): training plans for two, three or four days a week, with body weight, dumbbells or a gym, in a full or 20-minute version. Built from `js/data-programs.js` by `js/programs.js`; the choice is kept in the URL (`programs.html#3-db-full`).
 - **Heart and lungs** (`cardio.html`): aerobic training. The oxygen path and what training changes, three intensities with a heart-rate zone calculator (`js/cardio.js`), four methods, and how to combine them with the strength plans.
+- **Life stages** (`life.html`): the hub for the guides below.
 - **Training as a woman** (`women.html`): what is the same and what differs, a life-stage selector (regular cycles, pregnancy, after birth, perimenopause and after; `js/women.js`), bone across life, and the pelvic floor.
+- **Training in later life** (`older.html`): what ageing changes, a strength-reserve chart, three self-checks with reference values (`js/older.js`), the weekly dose, where to start and when to get advice.
 
 Every page is available in English and Simplified Chinese (button in the header; `?lang=zh` or `?lang=en` forces one).
 
