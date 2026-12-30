@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-title-zh="原理 — 体育">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Principles — Physical Education</title>
+<meta name="description" content="How the body adapts to training: overload, progression, specificity, effort, dose, recovery, reversibility and individual response, with the evidence for each. 身体如何适应训练。">
+<script src="js/i18n.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="principles">
+<header class="site">
+  <a class="brand" href="index.html"><span lang="en">Physical Education</span><span lang="zh">体育</span></a>
+  <nav>
+    <a href="muscles.html"><span lang="en">Muscles</span><span lang="zh">肌肉</span></a>
+    <a href="bones.html"><span lang="en">Bones</span><span lang="zh">骨骼</span></a>
+    <a href="movements.html"><span lang="en">Movements</span><span lang="zh">动作</span></a>
+    <a href="principles.html" aria-current="page"><span lang="en">Principles</span><span lang="zh">原理</span></a>
+    <button class="lang-btn" id="lang" type="button">中文</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <p class="eyebrow"><span lang="en">Principles</span><span lang="zh">原理</span></p>
+    <h1><span lang="en">How the body adapts</span><span lang="zh">身体如何适应</span></h1>
+    <p class="lede" lang="en">Exercise does not make you fitter while you are doing it. A session is a signal: it tires the body and shows it what it was not ready for. The improvement comes afterwards, during recovery, if the signal was strong enough and is repeated. Every training method is a way of managing that cycle.</p>
+    <p class="lede" lang="zh">运动的当下并不会让你变得更强。一次训练是一个信号：它让身体疲劳，并告诉身体还有哪些方面没有准备好。进步发生在之后的恢复过程中，前提是信号足够强，并且不断重复。所有的训练方法，都是在管理这个循环。</p>
+  </section>
+
+  <figure class="curves">
+    <div>
+      <svg viewBox="0 0 520 236" role="img" aria-label="Fitness after one session: fatigue, recovery, adaptation, fading">
+        <path class="base" d="M24,124H500"/>
+        <path class="curve" d="M24,124 L70,124 C90,124 100,170 126,170 C160,170 182,126 206,120 C232,104 250,86 278,86 C330,86 390,122 500,124"/>
+        <path class="tick" d="M70,112V136"/>
+        <text x="70" y="104" text-anchor="middle" class="k"><tspan lang="en">Session</tspan><tspan lang="zh">训练</tspan></text>
+        <text x="126" y="190" text-anchor="middle"><tspan lang="en">Fatigue</tspan><tspan lang="zh">疲劳</tspan></text>
+        <text x="196" y="150" text-anchor="start"><tspan lang="en">Recovery</tspan><tspan lang="zh">恢复</tspan></text>
+        <text x="278" y="74" text-anchor="middle" class="k"><tspan lang="en">Adaptation</tspan><tspan lang="zh">适应</tspan></text>
+        <text x="436" y="88" text-anchor="middle"><tspan lang="en">Fades if nothing follows</tspan><tspan lang="zh">没有后续刺激就会消退</tspan></text>
+        <text x="500" y="140" text-anchor="end" class="s"><tspan lang="en">Starting level</tspan><tspan lang="zh">起始水平</tspan></text>
+        <g class="next"><path d="M140,202V214M278,202V214M452,202V214"/>
+          <text x="140" y="228" text-anchor="middle"><tspan lang="en">Too soon</tspan><tspan lang="zh">太早</tspan></text>
+          <text x="278" y="228" text-anchor="middle" class="k"><tspan lang="en">Next session here</tspan><tspan lang="zh">下一次训练在这里</tspan></text>
+          <text x="452" y="228" text-anchor="middle"><tspan lang="en">Too late</tspan><tspan lang="zh">太晚</tspan></text></g>
+      </svg>
+      <figcaption><span lang="en">One session. Fitness falls, recovers, rises a little above where it began, then fades if nothing follows.</span><span lang="zh">一次训练。体能先下降，再恢复，升到略高于原先的水平；如果没有后续刺激，又会回落。</span></figcaption>
+    </div>
+    <div>
+      <svg viewBox="0 0 520 236" role="img" aria-label="Repeated sessions at the right interval raise fitness step by step">
+        <path class="base" d="M24,168H500"/>
+        <path class="curve" d="M24,168 L44,168 C56,168 62,194 78,194 C100,194 110,151 136,151 C148,151 154,177 170,177 C192,177 202,134 228,134 C240,134 246,160 262,160 C284,160 294,117 320,117 C332,117 338,143 354,143 C376,143 386,100 412,100 L500,96"/>
+        <path class="tick" d="M44,156V180M136,139V163M228,122V146M320,105V129"/>
+        <text x="500" y="184" text-anchor="end" class="s"><tspan lang="en">Starting level</tspan><tspan lang="zh">起始水平</tspan></text>
+        <text x="44" y="220" text-anchor="middle"><tspan lang="en">Session 1</tspan><tspan lang="zh">第1次</tspan></text>
+        <text x="136" y="220" text-anchor="middle">2</text><text x="228" y="220" text-anchor="middle">3</text><text x="320" y="220" text-anchor="middle">4</text>
+        <text x="440" y="80" text-anchor="middle" class="k"><tspan lang="en">Each session starts higher</tspan><tspan lang="zh">每次训练的起点都更高</tspan></text>
+      </svg>
+      <figcaption><span lang="en">Sessions repeated once recovery is complete. Each one builds on the last.</span><span lang="zh">在恢复完成后重复训练。每一次都建立在上一次的基础上。</span></figcaption>
+    </div>
+  </figure>
+  <p class="table-note curves-note"><span lang="en">A simplified model. Tissues recover at different speeds, but the sequence is the same for all of them.</span><span lang="zh">这是一个简化的模型。各种组织恢复的速度不同，但顺序都是一样的。</span></p>
+
+  <section class="prose" lang="en">
+    <h2>Eight rules that follow from it</h2>
+    <p class="lede">These apply to every muscle, bone and movement on this site. The numbers come from the studies listed at the bottom of the page.</p>
+    <div class="cards four">
+      <div class="card"><span class="n">01</span><h3>Overload</h3>
+        <p>A tissue adapts only when it is asked for more than it is used to. Work you can already do comfortably keeps what you have. The demand does not need to be extreme: slightly more than last time is enough.</p></div>
+      <div class="card"><span class="n">02</span><h3>Progression</h3>
+        <p>As you adapt, the same session becomes a smaller signal, so the work has to rise over time. In trained lifters, adding reps at the same load and adding load at the same reps built similar muscle and strength over eight weeks. Use whichever you can add this week.</p></div>
+      <div class="card"><span class="n">03</span><h3>Specificity</h3>
+        <p>The body adapts to exactly what it is given. Heavy loads build maximal strength better than light ones, while muscle grows across a wide range of loads when sets are hard. Tendons stiffen mainly under high loads, bone responds to impact and heavy lifting, and endurance needs sustained work. Train the quality you want.</p></div>
+      <div class="card"><span class="n">04</span><h3>Effort</h3>
+        <p>How close a set comes to failure matters for muscle growth: the closer, the more growth. Strength gains depend much less on this and more on the load. Leaving 1–3 reps in reserve on most sets gets most of the benefit at a lower cost in fatigue.</p></div>
+      <div class="card"><span class="n">05</span><h3>Dose</h3>
+        <p>More hard sets per muscle per week produce more growth, with diminishing returns. Training each muscle at least twice a week is a sound default. The minimum is small: in trained men, a single hard set of 6–12 reps two or three times a week still raised maximal strength.</p></div>
+      <div class="card"><span class="n">06</span><h3>Recovery</h3>
+        <p>Adaptation is built between sessions. Several nights of short sleep reduce force in multi-joint lifts. Protein up to about 1.6 g per kg of body weight per day supports gains in lean mass. Resting three minutes between sets produced more strength and size than one minute. Planned easy weeks are optional: a week off in the middle of a nine-week programme did not change muscle growth and slightly reduced strength gains.</p></div>
+      <div class="card"><span class="n">07</span><h3>Reversibility</h3>
+        <p>Adaptations fade when the signal stops, but slowly, and keeping them costs far less than building them. After 16 weeks of training, young adults kept their muscle size and strength for 32 weeks on one session a week at a third of the original volume. Older adults needed more than that to keep their muscle size.</p></div>
+      <div class="card"><span class="n">08</span><h3>Individuality</h3>
+        <p>People respond differently to the same programme. After 12 weeks of identical arm training in 585 adults, muscle size changed by between −2% and +59%, and strength by between 0% and +250%. Judge a programme by your own training log, not by someone else’s results.</p></div>
+    </div>
+  </section>
+
+  <section class="prose" lang="en">
+    <h2>What adapts, and how fast</h2>
+    <p class="lede">Different tissues answer different signals, on very different timescales.</p>
+    <table class="dose-table">
+      <thead><tr><th>Tissue</th><th>Signal</th><th>What changes</th><th>When it shows</th></tr></thead>
+      <tbody>
+        <tr><td><b>Nervous system</b></td><td>Practising a lift; heavy loads</td><td>Better coordination and fuller use of the muscle you already have</td><td>Within days. Most of the strength gained in the first weeks</td></tr>
+        <tr><td><b>Muscle</b></td><td>Hard sets close to failure</td><td>Thicker fibres</td><td>6–10 weeks to measure: about 5% in the front of the thigh after 10 weeks of squats</td></tr>
+        <tr><td><b>Tendon</b></td><td>Heavy loads</td><td>A stiffer, stronger tendon</td><td>12 weeks or more</td></tr>
+        <tr><td><b>Bone</b></td><td>Impact and heavy loading</td><td>Denser, stronger bone at the loaded site</td><td>Many months to years</td></tr>
+        <tr><td><b>Heart and blood vessels</b></td><td>Sustained or repeated hard aerobic work</td><td>A larger stroke volume, more capillaries and mitochondria</td><td>A few weeks</td></tr>
+      </tbody>
+    </table>
+    <p class="table-note">The slow tissues set the pace. Muscle strength can outrun tendon and bone in the first months, which is one reason to raise loads gradually.</p>
+  </section>
+
+  <section class="prose" lang="en">
+    <h2>Putting it to use</h2>
+    <p class="lede">A simple rule for when to add load, and how much activity health requires.</p>
+    <div class="cards two">
+      <div class="card"><span class="n">When to add load</span><h3>Reps first, then weight</h3>
+      <ol class="ex">
+        <li><b>Pick a rep range</b><span>For example 6–10 reps for a squat or press, 10–15 for a smaller exercise.</span></li>
+        <li><b>Start at the bottom of it</b><span>Choose a load you can lift for the lowest number with about 2 reps in reserve.</span></li>
+        <li><b>Add reps first</b><span>Each session, try to add a rep to one or more sets, until every set reaches the top of the range.</span></li>
+        <li><b>Then add load</b><span>Add the smallest step available, about 2.5–5%, and start again at the bottom of the range.</span></li>
+        <li><b>If you stall for three weeks</b><span>Check sleep, food and effort first. Then add a set. Change the exercise last.</span></li>
+      </ol>
+      <p>Write every session down. Without a log you cannot tell whether you are progressing.</p></div>
+      <div class="card"><span class="n">How much is enough</span><h3>The dose for health</h3>
+        <p>The World Health Organization recommends 150–300 minutes of moderate aerobic activity a week, or 75–150 minutes of vigorous activity, plus muscle-strengthening work for all major muscle groups on two or more days.</p>
+        <p>In cohort studies, 30–60 minutes of strength training a week went with a 10–20% lower risk of death, cardiovascular disease and cancer. Combined with aerobic activity the reduction in deaths was about 40%.</p>
+        <p>Aerobic and strength training can share a week. Adding aerobic work did not reduce gains in muscle size or maximal strength. It did reduce gains in explosive strength when both were done in the same session, so separate them by a few hours if power matters to you.</p></div>
+    </div>
+  </section>
+
+  <section class="prose" lang="zh">
+    <h2>由此得出的八条规律</h2>
+    <p class="lede">它们适用于本站的每一块肌肉、每一块骨和每一种动作。其中的数字来自页面底部列出的研究。</p>
+    <div class="cards four">
+      <div class="card"><span class="n">01</span><h3>超负荷</h3>
+        <p>只有当要求超过组织已经习惯的水平时，它才会适应。你已经能轻松完成的训练只能维持现状。要求不必很极端：比上一次多一点就够了。</p></div>
+      <div class="card"><span class="n">02</span><h3>渐进</h3>
+        <p>随着身体适应，同样的训练带来的刺激会变小，所以训练量必须逐步提高。在有训练基础的人当中，重量不变增加次数，和次数不变增加重量，8周内带来的肌肉和力量增长相近。这一周能加哪一样，就加哪一样。</p></div>
+      <div class="card"><span class="n">03</span><h3>专项性</h3>
+        <p>身体只对它实际承受的刺激产生适应。大重量比小重量更能提高最大力量；而只要每组足够努力，肌肉在很宽的重量范围内都会增长。肌腱主要在大负荷下变得更硬，骨对冲击和大重量有反应，耐力需要持续的工作。想要哪种能力，就练哪种能力。</p></div>
+      <div class="card"><span class="n">04</span><h3>努力程度</h3>
+        <p>一组做到离力竭多近，对肌肉增长有影响：越接近力竭，增长越多。力量的提高对此的依赖小得多，更多取决于重量。大多数组保留1–3次余力，就能以较小的疲劳代价获得大部分收益。</p></div>
+      <div class="card"><span class="n">05</span><h3>训练量</h3>
+        <p>每块肌肉每周的有效组数越多，增长越多，但收益递减。每块肌肉每周至少练两次是稳妥的默认做法。所需的最低量很小：在有训练基础的男性中，每周两到三次、每次只做一组6–12次的高强度组，仍然提高了最大力量。</p></div>
+      <div class="card"><span class="n">06</span><h3>恢复</h3>
+        <p>适应是在两次训练之间完成的。连续几晚睡眠不足会降低多关节动作的发力。每天每公斤体重约1.6克以内的蛋白质有助于瘦体重增长。组间休息3分钟比休息1分钟带来更多的力量和肌肉增长。安排减量周并非必需：在9周的训练计划中途停练一周，肌肉增长没有变化，力量增长略有减少。</p></div>
+      <div class="card"><span class="n">07</span><h3>可逆性</h3>
+        <p>刺激停止后，适应会消退，但消退得很慢，而且维持的代价远小于建立的代价。训练16周后，年轻人每周只练一次、训练量为原来的三分之一，就能在32周内保持肌肉围度和力量。年龄较大的人需要更多的训练量才能保持肌肉围度。</p></div>
+      <div class="card"><span class="n">08</span><h3>个体差异</h3>
+        <p>同样的训练计划，每个人的反应不同。585名成年人做了12周完全相同的手臂训练后，肌肉围度的变化从−2%到+59%不等，力量的变化从0%到+250%不等。评价一个计划要看你自己的训练记录，而不是别人的结果。</p></div>
+    </div>
+  </section>
+
+  <section class="prose" lang="zh">
+    <h2>什么在适应，适应得多快</h2>
+    <p class="lede">不同的组织对不同的刺激作出反应，所需的时间也相差很大。</p>
+    <table class="dose-table">
+      <thead><tr><th>组织</th><th>刺激</th><th>发生的变化</th><th>何时显现</th></tr></thead>
+      <tbody>
+        <tr><td><b>神经系统</b></td><td>练习某个动作；大重量</td><td>协调性更好，更充分地调动已有的肌肉</td><td>几天之内。最初几周增长的力量大部分来自这里</td></tr>
+        <tr><td><b>肌肉</b></td><td>接近力竭的高强度组</td><td>肌纤维变粗</td><td>6–10周才能测量到：深蹲训练10周后，大腿前侧约增长5%</td></tr>
+        <tr><td><b>肌腱</b></td><td>大负荷</td><td>肌腱更硬、更强</td><td>12周或更久</td></tr>
+        <tr><td><b>骨</b></td><td>冲击和大负荷</td><td>受力部位的骨密度和强度提高</td><td>数月到数年</td></tr>
+        <tr><td><b>心脏和血管</b></td><td>持续的或反复的高强度有氧运动</td><td>每搏输出量增大，毛细血管和线粒体增多</td><td>几周</td></tr>
+      </tbody>
+    </table>
+    <p class="table-note">适应慢的组织决定了整体的节奏。最初几个月里，肌肉力量的增长可能快于肌腱和骨，这也是重量要逐步增加的原因之一。</p>
+  </section>
+
+  <section class="prose" lang="zh">
+    <h2>如何运用</h2>
+    <p class="lede">一条关于何时加重量的简单规则，以及健康所需的运动量。</p>
+    <div class="cards two">
+      <div class="card"><span class="n">何时加重量</span><h3>先加次数，再加重量</h3>
+      <ol class="ex">
+        <li><b>选定一个次数范围</b><span>例如深蹲或推举用6–10次，较小的动作用10–15次。</span></li>
+        <li><b>从范围的下限开始</b><span>选一个能完成下限次数、并且还剩约2次余力的重量。</span></li>
+        <li><b>先加次数</b><span>每次训练争取让一组或几组多做一次，直到每一组都达到范围的上限。</span></li>
+        <li><b>再加重量</b><span>加上可用的最小一级重量，约2.5–5%，然后回到范围的下限重新开始。</span></li>
+        <li><b>如果连续三周没有进步</b><span>先检查睡眠、饮食和努力程度。然后加一组。最后才考虑换动作。</span></li>
+      </ol>
+      <p>把每次训练都记录下来。没有记录，就无法判断自己是否在进步。</p></div>
+      <div class="card"><span class="n">多少才够</span><h3>健康所需的运动量</h3>
+        <p>世界卫生组织建议每周进行150–300分钟中等强度有氧运动，或75–150分钟高强度有氧运动，并且每周至少两天进行针对所有主要肌群的力量训练。</p>
+        <p>队列研究显示，每周30–60分钟的力量训练与死亡、心血管疾病和癌症风险降低10–20%相关。与有氧运动结合时，死亡风险降低约40%。</p>
+        <p>有氧训练和力量训练可以安排在同一周。加入有氧训练并没有减少肌肉围度和最大力量的增长。但两者放在同一次训练中时，爆发力的增长会减少；如果你看重爆发力，把两者隔开几个小时。</p></div>
+    </div>
+  </section>
+
+  <section class="prose" id="sources">
+    <h2><span lang="en">Sources</span><span lang="zh">参考文献</span></h2>
+    <p class="lede" lang="en">The general principles follow standard strength and conditioning texts. The specific findings come from the studies below.</p>
+    <p class="lede" lang="zh">一般原理依据通行的体能训练教材；具体结论来自以下研究。</p>
+    <ol class="refs">
+      <li>Haff GG, Triplett NT, eds. <i>Essentials of Strength Training and Conditioning</i>, 4th ed. Human Kinetics; 2016.</li>
+      <li>Plotkin D, et al. Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. <i>PeerJ.</i> 2022;10:e14142.</li>
+      <li>Lopez P, et al. Resistance training load effects on muscle hypertrophy and strength gain: systematic review and network meta-analysis. <i>Med Sci Sports Exerc.</i> 2021;53(6):1206–16.</li>
+      <li>Bohm S, Mersmann F, Arampatzis A. Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults. <i>Sports Med Open.</i> 2015;1:7.</li>
+      <li>Robinson ZP, et al. Exploring the dose–response relationship between estimated resistance training proximity to failure, strength gain, and muscle hypertrophy: a series of meta-regressions. <i>Sports Med.</i> 2024;54(9):2209–31.</li>
+      <li>Refalo MC, et al. Influence of resistance training proximity-to-failure on skeletal muscle hypertrophy: a systematic review with meta-analysis. <i>Sports Med.</i> 2023;53(3):649–65.</li>
+      <li>Schoenfeld BJ, Ogborn D, Krieger JW. Dose-response relationship between weekly resistance training volume and increases in muscle mass. <i>J Sports Sci.</i> 2017;35(11):1073–82.</li>
+      <li>Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. <i>Sports Med.</i> 2016;46(11):1689–97.</li>
+      <li>Androulakis-Korakakis P, Fisher JP, Steele J. The minimum effective training dose required to increase 1RM strength in resistance-trained men: a systematic review and meta-analysis. <i>Sports Med.</i> 2020;50(4):751–65.</li>
+      <li>Knowles OE, et al. Inadequate sleep and muscle strength: implications for resistance training. <i>J Sci Med Sport.</i> 2018;21(9):959–68.</li>
+      <li>Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. <i>Br J Sports Med.</i> 2018;52(6):376–84.</li>
+      <li>Schoenfeld BJ, et al. Longer interset rest periods enhance muscle strength and hypertrophy in resistance-trained men. <i>J Strength Cond Res.</i> 2016;30(7):1805–12.</li>
+      <li>Coleman M, et al. Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations. <i>PeerJ.</i> 2024;12:e16777.</li>
+      <li>Bickel CS, Cross JM, Bamman MM. Exercise dosing to retain resistance training adaptations in young and older adults. <i>Med Sci Sports Exerc.</i> 2011;43(7):1177–87.</li>
+      <li>Hubal MJ, et al. Variability in muscle size and strength gain after unilateral resistance training. <i>Med Sci Sports Exerc.</i> 2005;37(6):964–72.</li>
+      <li>Kubo K, Ikebukuro T, Yata H. Effects of squat training with different depths on lower limb muscle volumes. <i>Eur J Appl Physiol.</i> 2019;119(9):1933–42.</li>
+      <li>Bull FC, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. <i>Br J Sports Med.</i> 2020;54(24):1451–62.</li>
+      <li>Momma H, et al. Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies. <i>Br J Sports Med.</i> 2022;56(13):755–63.</li>
+      <li>Schumann M, et al. Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: an updated systematic review and meta-analysis. <i>Sports Med.</i> 2022;52(3):601–12.</li>
+    </ol>
+  </section>
+</main>
+
+<footer><span lang="en">Educational material, not medical advice. If you have pain, an injury or a medical condition, see a qualified clinician before starting a programme.</span><span lang="zh">本站内容仅供学习参考，不构成医疗建议。如有疼痛、伤病或其他健康问题，请在开始训练前咨询专业医务人员。</span></footer>
+</body>
+</html>

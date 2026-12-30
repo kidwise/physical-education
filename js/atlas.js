@@ -14,14 +14,16 @@
       superficial: 'Superficial', deep: 'Deep', deepTag: 'deep', search: (n) => `Search ${n}s…`, layer: 'Layer', view: 'View',
       origin: 'Origin', insertion: 'Insertion', action: 'Action', nerve: 'Innervation',
       traits: 'Characteristics', train: 'How to train it', dose: 'Programming', cues: 'Technique &amp; common mistakes', note: 'Worth knowing',
-      type: 'Type', count: 'Number', joints: 'Joints', landmarks: 'Landmarks', func: 'What it does', load: 'How to keep it strong'
+      type: 'Type', count: 'Number', joints: 'Joints', landmarks: 'Landmarks', func: 'What it does', load: 'How to keep it strong',
+      moves: 'Movements that use it', prime: 'prime mover', assist: 'assisting', stab: 'stabiliser'
     },
     zh: {
       front: '前面', back: '后面', frontView: '前面观', backView: '后面观',
       superficial: '浅层', deep: '深层', deepTag: '深层', search: (n) => `搜索${n}…`, layer: '层次', view: '视图',
       origin: '起点', insertion: '止点', action: '作用', nerve: '神经支配',
       traits: '特点', train: '如何训练', dose: '训练安排', cues: '技术要点与常见错误', note: '值得了解',
-      type: '类型', count: '数量', joints: '关节', landmarks: '骨性标志', func: '功能', load: '如何保持强健'
+      type: '类型', count: '数量', joints: '关节', landmarks: '骨性标志', func: '功能', load: '如何保持强健',
+      moves: '用到它的动作', prime: '主动肌', assist: '协同肌', stab: '稳定肌'
     }
   }[LANG];
   const GROUPS_ZH = {
@@ -312,11 +314,27 @@
   const fact = (k, v) => (v ? `<div><dt>${STR[k]}</dt><dd>${v}</dd></div>` : '');
   const head = (d) => `<p class="eyebrow">${groupName(d.group)}${d.deep ? ' · ' + STR.deep : ''}</p><h2>${d.name}</h2><p class="latin">${d.latin}</p><p class="summary">${d.summary}</p>`;
 
+  // movement patterns that use a muscle (only when data-movements.js is loaded), strongest role first
+  let usedIn = null;
+  const movesFor = (id) => {
+    if (!usedIn) {
+      usedIn = {};
+      const zh = (LANG === 'zh' && window.MOVEMENTS_ZH) || {};
+      ['prime', 'assist', 'stab'].forEach((role) => (window.MOVEMENTS || []).forEach((mv) => mv[role].forEach((mid) => {
+        (usedIn[mid] = usedIn[mid] || []).push({ id: mv.id, name: (zh[mv.id] && zh[mv.id].name) || mv.name, role });
+      })));
+    }
+    const list = usedIn[id];
+    return list ? `<h3>${STR.moves}</h3><div class="chips">` +
+      list.map((u) => `<a class="chip chip-${u.role}" href="movements.html#${u.id}">${u.name} <small>${STR[u.role]}</small></a>`).join('') + '</div>' : '';
+  };
+
   const renderMuscle = (m) => head(m) +
     `<dl class="facts">${fact('origin', m.origin)}${fact('insertion', m.insertion)}${fact('action', m.action)}${fact('nerve', m.nerve)}</dl>` +
     `<h3>${STR.traits}</h3><p>${m.traits}</p>` +
     `<h3>${STR.train}</h3><ol class="ex">${m.exercises.map(([n, t]) => `<li><b>${n}</b><span>${t}</span></li>`).join('')}</ol>` +
     `<p class="dose"><b>${STR.dose}</b>${m.dose}</p>` +
+    movesFor(m.id) +
     `<h3>${STR.cues}</h3><ul class="cues">${m.cues.map((c) => `<li>${c}</li>`).join('')}</ul>` +
     (m.note ? `<aside class="note"><b>${STR.note}</b>${m.note}</aside>` : '');
 
