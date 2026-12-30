@@ -28,7 +28,7 @@
   }[LANG];
   const GROUPS_ZH = {
     'Neck & shoulders': '颈部与肩部', 'Chest': '胸部', 'Back': '背部', 'Arms': '手臂', 'Core': '核心', 'Hips & glutes': '髋部与臀部', 'Thighs': '大腿', 'Lower legs': '小腿',
-    'Skull': '颅骨', 'Spine': '脊柱', 'Thorax': '胸廓', 'Shoulder girdle': '肩带', 'Arm & hand': '上肢与手', 'Pelvis': '骨盆', 'Leg & foot': '下肢与足'
+    'Skull': '颅骨', 'Spine': '脊柱', 'Thorax': '胸廓', 'Shoulder girdle': '肩带', 'Arm & hand': '上肢与手', 'Pelvis': '骨盆', 'Leg & foot': '下肢与足', 'Upper limb': '上肢', 'Lower limb': '下肢'
   };
   const groupName = (g) => (LANG === 'zh' && GROUPS_ZH[g]) || g;
   const pick = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v[LANG] || v.en : v);
